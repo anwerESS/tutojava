@@ -226,7 +226,7 @@ public class User {
 </dependency>
 ```
 
-### **Points clés pour l'entretien**
+### **Points clés**
 
 - **@Valid** déclenche la validation basée sur les constraints annotations
 - **Bean Validation API (JSR-380)** avec Hibernate Validator

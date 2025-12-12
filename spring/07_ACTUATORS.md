@@ -90,7 +90,7 @@ management:
         include: health, info, metrics  # Limiter les endpoints
 ```
 
-### **Points clés pour l'entretien**
+### **Points clés**
 
 - Actuator fournit des **production-ready features** pour le monitoring
 - Expose des endpoints via `/actuator/*`

@@ -1938,7 +1938,7 @@ function App() {
 
 ---
 
-## 🎓 POINTS CLÉS POUR L'ENTRETIEN
+## 🎓 POINTS CLÉS
 
 1. **Expliquez useState avec un exemple** (question garantie)
 2. **Différence state vs props** (très fréquent)

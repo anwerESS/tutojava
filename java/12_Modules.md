@@ -858,7 +858,7 @@ module com.myapp.client {
 
 ---
 
-## Points Clés pour l'Entretien
+## Points Clés
 
 ### Modules
 - **Module-info.java**: descripteur du module (racine du module)

@@ -985,7 +985,7 @@ long count = numbers.parallelStream().count();
 
 ---
 
-## Points Clés pour l'Entretien
+## Points Clés
 
 ### Threads
 - **Thread**: Créer avec `Runnable` ou extends `Thread`

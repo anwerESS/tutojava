@@ -544,7 +544,7 @@ database:
 
 ---
 
-### **Points clés pour l'entretien**
+### **Points clés**
 
 **Configuration Management :**
 - **3 approches de lecture** : @Value, Environment, @ConfigurationProperties (best practice)

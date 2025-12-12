@@ -3319,8 +3319,6 @@ console.log(TimezoneHelper.convert(new Date(), 'Europe/Paris', 'Asia/Tokyo'));
 
 ## Résumé Final
 
-**Pour ton entretien - Points essentiels:**
-
 1. **Création de dates:**
    - `new Date()` - maintenant
    - Mois commence à 0 (janvier = 0)

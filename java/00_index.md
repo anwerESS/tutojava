@@ -1,6 +1,3 @@
-Here’s your corrected version with all **anchor links fixed** (spaces replaced by hyphens `-` after `#`):
-
----
 
 [**Chapter 1: Building Blocks**](./01_Building_Blocks.md)
 

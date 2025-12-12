@@ -2124,7 +2124,7 @@ function DarkModeProvider({ children }) {
 
 ---
 
-## 🎓 POINTS CLÉS POUR L'ENTRETIEN
+## 🎓 POINTS CLÉS
 
 1. **useState vs useReducer** : Savoir quand utiliser chacun
 2. **Context API** : Pattern complet (create, provider, hook)

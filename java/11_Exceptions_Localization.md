@@ -866,7 +866,7 @@ public String getMessage(ResourceBundle bundle, String key, String defaultValue)
 
 ---
 
-## Points Clés pour l'Entretien
+## Points Clés
 
 ### Exceptions
 - **Checked exceptions** doivent être déclarées (`throws`) ou catchées

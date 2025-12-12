@@ -2801,7 +2801,7 @@ const pizzaOpts = {
 
 ---
 
-**🎯 Points Clés pour l'Entretien:**
+**🎯 Points Clés**
 
 1. **Toujours profiler AVANT d'optimiser** (no premature optimization)
 2. **React.memo** pour composants lourds avec props stables

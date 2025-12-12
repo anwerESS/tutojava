@@ -206,7 +206,7 @@ webRequest.getDescription(true)   // URI complète avec query params
 7. **Handle validation exceptions** (MethodArgumentNotValidException)
 8. **Créer un handler global** (Exception.class) comme filet de sécurité
 
-### **Points clés pour l'entretien**
+### **Points clés**
 
 - **@ResponseStatus** : Associe un status code à une exception
 - **@ControllerAdvice** : Global exception handler pour toute l'application

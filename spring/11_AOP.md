@@ -473,7 +473,7 @@ public Object cacheResult(ProceedingJoinPoint joinPoint) throws Throwable {
 
 ---
 
-### **Points clés pour l'entretien**
+### **Points clés**
 
 - **AOP** = séparation des cross-cutting concerns (logging, security, performance)
 - **Aspect** = Advice + Pointcut

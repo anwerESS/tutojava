@@ -1911,7 +1911,7 @@ const pizzaNextjs = {
 
 ---
 
-## 🎯 Points Clés pour l'Entretien
+## 🎯 Points Clés
 
 ```javascript
 const keyTakeaways = {

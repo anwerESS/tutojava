@@ -1827,7 +1827,7 @@ App
 
 ---
 
-## 🎓 POINTS CLÉS POUR L'ENTRETIEN
+## 🎓 POINTS CLÉS
 
 1. **Maîtrisez la différence props vs state** (question garantie !)
 2. **Expliquez le one-way data flow** avec un exemple concret
